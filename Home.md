@@ -148,3 +148,14 @@ A análise de UCP é uma técnica utilizada para estimar o escopo do produto e o
 4.	Cálculo dos Pontos de Casos de Uso Totais: Some os pontos de caso de uso de todos os casos identificados. Isso dará o total de pontos de caso de uso.
 5.	Estimativa do Tempo de Desenvolvimento: Com base no total de pontos de caso de uso, pode-se fazer uma estimativa aproximada do tempo necessário para desenvolver o aplicativo. A duração do desenvolvimento por ponto de caso de uso pode variar de acordo com a equipe e as tecnologias utilizadas.
 ![Captura de tela 2023-10-26 200753](https://github.com/EduardoCopceski/Abex/assets/142616819/6e46b6f8-a87e-4c12-afe7-930d86c89e89)
+
+
+## 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+![mm (1)](https://github.com/EduardoCopceski/Engenharia/assets/142616819/174d7d23-efab-4907-9e0f-59b1d282b5e7)
+ator "comprador" o comprador ator "Administrador" o admin
+left to right direction skinparam packageStyle rect
+rectangle Sistema {  --> (LogIn) Comprador --> (VisualizarMateriaisDoProduto) Comprador --> (ConfigurarCompra) Comprador --> (ConfirmarPagamento) Comprador --> SepararCompra) Comprador --> (EnviarProduto) Comprador --> (ConfirmarEntrega)
+admin --> (GerenciarComprador) admin --> (ConfirmarPagamento) admin 
+-->(MonitorarEntrega  }
+@enduml
+
