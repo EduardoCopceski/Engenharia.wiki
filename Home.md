@@ -159,3 +159,31 @@ admin --> (GerenciarComprador) admin --> (ConfirmarPagamento) admin
 -->(MonitorarEntrega  }
 @enduml
 
+## 2.2.4 Modelo de dominio
+![WhatsApp Image 2023-12-06 at 09 17 10](https://github.com/EduardoCopceski/Engenharia/assets/142616819/3998e094-3d7f-4043-be1b-0402a0a961e5)
+
+
+## Modelo de classes de analise
+![WhatsApp Image 2023-12-06 at 15 32 50](https://github.com/EduardoCopceski/Engenharia/assets/142616819/8bf9b872-5b19-49c3-ac73-b898f4e4bfd3)
+ class Usuario {- ID_Usuario : int - Nome : String - Email : int - Senha : String - Endereço : String
+ class Admin - ID_Admin : int - Nome : String - ContaBancaria : String - CorreioEletronico : String
+ class Sistema - usuario : List<Usuario,?> - admin : List<vendedor,?>
+
++ iniciarSessão(usuarios : int) : boolean
++ verificarMateriaisDisponiveis() : List<Materiais>
++ confirmarProduto(UsuarioCliente : int, progresso : Progresso) : void
++ escolherFormaDePagamento(UsuarioCliente : int, progresso : Progresso) : void
++ registrarCompra(adminVendedor : int progresso: Progresso) : void
++ ConfirmarPagamento(adminVendedor : int progresso: Progresso) : void
++ enviarPedido(adminVendedor : int) : int
++ confirmarEntrega(UsuarioCliente : int) : int
++ adicionarUsuario(usuario : Usuario) : void
++ eliminarUsuario(UsarioCliente : int) : void
++ adicionarAdmin(admin : Vendedor) : void
++ eliminarAdmin(adminVendedor : int) : void
+
+class Usuario - ID_Usuario : int - Nome : String - Email : int - Senha : String - Endereço : String
+Class Admin  - ID_Admin : int - Nome : String - ContaBancaria : String - CorreioEletronico : String
+Class Compra  - NumeroPedido : int - NotaFiscal : int
+Usuario --*Pedido Usuario -- Produto Admin *-- "1" Usuario Sistema *-- "1" Admin sistema *--"1" Compra
+@enduml
